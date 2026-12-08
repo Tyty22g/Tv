@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=500000,RESOLUTION=0x0,NAME="Stream"
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:49:14:81&stream=242283&extension=m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=500000,RESOLUTION=640x360,NAME="360"
+https://ktlive.pushyourcss2.world/hls/19db2e8b566a44f18984b338879ca4c9/index.m3u8
